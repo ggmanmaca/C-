@@ -1,0 +1,13 @@
+print("Запускаем движок C+!");
+
+let score = 11;
+if score = 11;
+	print("Условие совпало: score равен 11!");
+
+window(500, 400);
+window.color("122,2,144");
+print.window("Привет из C+! Нажми T");
+
+if KEY(t) = True;
+	print("Нажата клавиша T!");
+	window.color("20,180,90");
